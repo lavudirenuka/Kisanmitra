@@ -1,0 +1,51 @@
+<html>
+<head>
+<title>Kisan Mitra - Profile</title>
+
+<script>
+function loadProfile()
+{
+    document.getElementById("pname").innerHTML = localStorage.getItem("name");
+    document.getElementById("pgender").innerHTML = localStorage.getItem("gender");
+    document.getElementById("paddress").innerHTML = localStorage.getItem("address");
+    document.getElementById("pphone").innerHTML = localStorage.getItem("phone");
+}
+</script>
+
+</head>
+
+<body bgcolor="lightblue" onload="loadProfile()">
+
+<h1 align="center">👤 PROFILE PAGE</h1>
+
+<center>
+<table border="1" cellpadding="15">
+
+<tr>
+<td>Name:</td>
+<td id="pname"></td>
+</tr>
+
+<tr>
+<td>Gender:</td>
+<td id="pgender"></td>
+</tr>
+
+<tr>
+<td>Address:</td>
+<td id="paddress"></td>
+</tr>
+
+<tr>
+<td>Phone Number:</td>
+<td id="pphone"></td>
+</tr>
+
+</table>
+
+<br><br>
+<a href="homepage2.html">⬅ Back to home</a>
+</center>
+
+</body>
+</html>

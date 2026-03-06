@@ -1,0 +1,87 @@
+<html>
+<head>
+<title>Kisan Mitra - Login</title>
+
+<script>
+function loginCheck()
+{
+    var name = document.getElementById("name").value;
+    var gender = document.getElementById("gender").value;
+    var address = document.getElementById("address").value;
+    var phone = document.getElementById("phone").value;
+    var password = document.getElementById("password").value;
+
+    if(name=="" || gender=="" || address=="" || phone=="" || password=="")
+    {
+        alert("Please fill all fields");
+    }
+    else if(password.length < 6)
+    {
+        alert("Password must be at least 6 characters");
+    }
+    else
+    {
+        
+        localStorage.setItem("name", name);
+        localStorage.setItem("gender", gender);
+        localStorage.setItem("address", address);
+        localStorage.setItem("phone", phone);
+
+        alert("Login Successful!");
+        window.location.href = "homepage2.html";
+    }
+}
+</script>
+
+</head>
+
+<body bgcolor="lightcyan">
+
+<h1 align="center">KISAN MITRA LOGIN</h1>
+
+<center>
+<table border="1" cellpadding="15">
+
+<tr>
+<td>Name:</td>
+<td><input type="text" id="name"></td>
+</tr>
+
+<tr>
+<td>Gender:</td>
+<td>
+<select id="gender">
+<option value="">Select</option>
+<option>Male</option>
+<option>Female</option>
+<option>other</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>Address:</td>
+<td><input type="text" id="address"></td>
+</tr>
+
+<tr>
+<td>Phone Number:</td>
+<td><input type="text" id="phone"></td>
+</tr>
+
+<tr>
+<td>Password:</td>
+<td><input type="password" id="password"></td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+<button onclick="loginCheck()">Login</button>
+</td>
+</tr>
+
+</table>
+</center>
+
+</body>
+</html>
